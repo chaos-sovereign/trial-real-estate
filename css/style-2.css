@@ -1,0 +1,58 @@
+*{box-sizing: border-box;
+max-width: 100%;
+}
+header{width: 100%;
+    height: 200px;
+    background: lightsteelblue;
+    text-align: center;
+    color: blueviolet;
+    font-size: 25px;
+    display: grid;
+    text-align: center;
+    align-items: center;
+}
+.pop{width: 100%;
+    height: 200px;
+background: lavender;
+padding: 20px;
+text-align: center;
+}
+.pol{width: 100%;
+height: 200px;
+background: lightskyblue;
+padding: 20px;
+text-align: center;
+}
+.rop{width: 100%;
+    height: 200px;
+background: blanchedalmond;
+color: black;
+padding: 20px;
+text-align: center;}
+
+.yop{width: 100%;
+    height: 200px;
+background: goldenrod;
+color: black;
+text-align: center;
+padding: 20px;}
+
+.top{width: 100%;
+    height: 200px;
+background: lightcoral;
+padding: 20px;
+text-align: center;}
+
+#fop{width: 100%;
+    height: 200px;
+background: black;
+color: white;padding: 20px; text-align: center;}
+
+footer{
+    width: 100%;
+    height: 200px;
+    background: lightskyblue;
+    text-align: center;
+    display: grid;
+    justify-content: center;
+}
